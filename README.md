@@ -1,4 +1,4 @@
-# Smart File Manager
+# Smart File Manager 
 
 An early Python desktop file-management application built with Tkinter and ttkbootstrap. It explores file navigation, colored tags and common file operations through a graphical interface.
 
